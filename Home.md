@@ -1,1 +1,3 @@
-Welcome to the sm-discord-bot wiki!
+# sm-discord-bot
+
+DiscordからJavaScriptを実行するためのDiscordボットで、WASIを使って動くSpiderMonkeyにコードは渡されて安全に実行されます。
